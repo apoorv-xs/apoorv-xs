@@ -9,16 +9,15 @@
 ╚═╝  ╚═╝╚═╝      ╚═════╝  ╚═════╝ ╚═╝  ╚═╝  ╚═══╝  
 ```
 
-**Independent 3D Graphics & Real-Time WebGL Systems Engineer**
+**Apoorv A S (`apoorvxs`) — Creative Technologist & Interactive Web Builder**
 
-*Creative Technologist & Spatial Systems Architect. Three.js · WebGL · WebGPU · Shaders. Built ERAVEX—a full-runtime GPU spatial engine.*
-*The Three.js team noticed the work. That's what happens when you treat the browser like a cinema screen.*
+*Fast mobile sites, luxury editorial storefronts, and interactive 3D web experiences. Built with React, Three.js, WebGL/WebGPU, GSAP, and AI-assisted agent workflows.*
 
-[![Portfolio](https://img.shields.io/badge/🎮_Portfolio-Play_Now-000000?style=flat-square)](https://apoorv.qzz.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-apoorv--a--s-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/apoorv-a-s)
+[![Portfolio](https://img.shields.io/badge/Portfolio-apoorv.qzz.io-000000?style=flat-square)](https://apoorv.qzz.io/)
+[![Maison Anima](https://img.shields.io/badge/Featured_Live-Maison_Anima-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://maison-anima.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-apoorv--a--s-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apoorv-a-s)
 [![X](https://img.shields.io/badge/X-%40apoorv__xs-black?style=flat-square&logo=x&logoColor=white)](https://x.com/apoorv_xs)
-[![Maison Anima](https://img.shields.io/badge/Live_Demo-Maison_Anima-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://maison-anima.vercel.app)
-[![ERAVEX](https://img.shields.io/badge/Live_Demo-ERAVEX-34D399?style=flat-square&logo=webgl&logoColor=white)](https://eravex.vercel.app/)
+[![Contact](https://img.shields.io/badge/Book_or_Inquire-apoorv.qzz.io%2Fcontact-10B981?style=flat-square)](https://apoorv.qzz.io/contact)
 
 </div>
 ---
