@@ -9,7 +9,7 @@
 ╚═╝  ╚═╝╚═╝      ╚═════╝  ╚═════╝ ╚═╝  ╚═╝  ╚═══╝  
 ```
 
-**Apoorv A S (`apoorvxs`) - Creative Technologist & Interactive Web Builder**
+**Apoorv A S (`apoorv-xs`) - Creative Technologist & Interactive Web Builder**
 
 *Fast mobile sites, luxury editorial storefronts, and interactive 3D web experiences. Built with React, Three.js, WebGL/WebGPU, GSAP, and AI-assisted agent workflows.*
 
@@ -20,6 +20,7 @@
 [![Sprint](https://img.shields.io/badge/48h_Sprint-apoorv--xs.vercel.app%2Fsprint-10B981?style=flat-square)](https://apoorv-xs.vercel.app/sprint)
 
 </div>
+
 ---
 
 <div align="center">
