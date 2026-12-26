@@ -9,27 +9,27 @@
 ╚═╝  ╚═╝╚═╝      ╚═════╝  ╚═════╝ ╚═╝  ╚═╝  ╚═══╝  
 ```
 
-**Apoorv A S (`apoorvxs`) — Creative Technologist & Interactive Web Builder**
+**Apoorv A S (`apoorvxs`) - Creative Technologist & Interactive Web Builder**
 
 *Fast mobile sites, luxury editorial storefronts, and interactive 3D web experiences. Built with React, Three.js, WebGL/WebGPU, GSAP, and AI-assisted agent workflows.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-apoorv.qzz.io-000000?style=flat-square)](https://apoorv.qzz.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-apoorv--xs.vercel.app-000000?style=flat-square)](https://apoorv-xs.vercel.app/)
 [![Maison Anima](https://img.shields.io/badge/Featured_Live-Maison_Anima-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://maison-anima.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-apoorv--a--s-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apoorv-a-s)
 [![X](https://img.shields.io/badge/X-%40apoorv__xs-black?style=flat-square&logo=x&logoColor=white)](https://x.com/apoorv_xs)
-[![Sprint](https://img.shields.io/badge/48h_Sprint-apoorv.qzz.io%2Fsprint-10B981?style=flat-square)](https://apoorv.qzz.io/sprint)
+[![Sprint](https://img.shields.io/badge/48h_Sprint-apoorv--xs.vercel.app%2Fsprint-10B981?style=flat-square)](https://apoorv-xs.vercel.app/sprint)
 
 </div>
 ---
 
 <div align="center">
 
-### 🛡️ Verified Proof-of-Work & Institutional Validation
+### Verified Proof-of-Work & Institutional Validation
 
 [![Twenty CRM React 19 Performance](https://img.shields.io/badge/Twenty_CRM_(YC_W23)-React_19_Performance_(PR_#29349)-20232A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/twentyhq/twenty/pull/29349)
-[![Twenty CRM Core Contributor](https://img.shields.io/badge/Twenty_CRM_(YC_W23)-Core_Contributor_(Commit_ddcddd4)-20232A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/twentyhq/twenty/pull/29173)
+[![Twenty CRM Open Source Contributor](https://img.shields.io/badge/Twenty_CRM_(YC_W23)-OSS_Contributor_(Commit_ddcddd4)-20232A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/twentyhq/twenty/pull/29173)
 [![Wordfence Security Researcher](https://img.shields.io/badge/Wordfence-AppSec_Researcher_(CWE--862)-D9381E?style=for-the-badge&logo=shield&logoColor=white)](https://www.wordfence.com/threat-intel/bug-bounty-program/)
-[![Three.js Recognized](https://img.shields.io/badge/Three.js-Recognized_by_Team-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://apoorv.qzz.io/sprint)
+[![Three.js Recognized](https://img.shields.io/badge/Three.js-Recognized_by_Team-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://apoorv-xs.vercel.app/sprint)
 [![Solana L1 Protocol](https://img.shields.io/badge/Solana-L1_Protocol_Researcher-14F195?style=for-the-badge&logo=solana&logoColor=black)](https://github.com/apoorv-xs/solana-validator-transaction-ordering)
 
 </div>
@@ -56,14 +56,14 @@
 
 | Project | What it is | Live / Link |
 |---|---|---|
-| ⚡ **[Twenty CRM React 19 Engine](https://github.com/twentyhq/twenty/pull/29349)** | Fixed infinite re-render cascading in `useFrontComponentExecutionContext` object selectors during heavy React 19 reconciliation. Merged into main. | [→ PR #29349](https://github.com/twentyhq/twenty/pull/29349) |
-| 💎 **[Swap.io x402 Kinetic Vault](https://apoorv-xs.github.io/swap-x402/)** | Autonomous 60 FPS WebGL kinetic visualizer & procedural mesh with x402 on-chain USDC micropayment protocol. | [→ Live](https://apoorv-xs.github.io/swap-x402/) \| [Repo](https://github.com/apoorv-xs/swap-x402) |
-| ⚡ **[Solana Validator Core](https://github.com/apoorv-xs/solana-validator-transaction-ordering)** | Deep L1 systems research: BankingStage, Jito MEV bundles, write-lock contention & latency simulations. | [→ Repo](https://github.com/apoorv-xs/solana-validator-transaction-ordering) |
-| 🏢 **[Twenty CRM (YC W23)](https://github.com/twentyhq/twenty/pull/29173)** | Core server contribution: OAuth token refresh & provider expiration synchronization. Merged into main. | [→ PR #29173](https://github.com/twentyhq/twenty/pull/29173) |
-| ✨ **[Maison Anima](https://github.com/apoorv-xs/Maison-Anima)** | Luxury e-commerce frontend — GSAP, Web Audio API foley synthesis, wax-seal login, 3D parallax. | [→ Live](https://maison-anima.vercel.app) |
-| 🔥 **[Flux](https://github.com/apoorv-xs/Flux)** | Real-time Navier-Stokes fluid simulation in WebGL. Double-buffered shader pipeline. Design-to-code exporter. | [→ Live](https://flux-fluid-studio.vercel.app) |
-| 🔭 **[Oversight](https://github.com/apoorv-xs/Oversight)** | Full-stack network monitor — live packet capture → 3D WebGL globe at 60 FPS. Python / FastAPI / WebSockets. | [→ Repo](https://github.com/apoorv-xs/Oversight) |
-| 👾 **[LevelDevil](https://github.com/apoorv-xs/LevelDevil)** | Game-inspired portfolio. Custom collision logic, speedrun mechanics. Vanilla JS, no frameworks. | [→ Live](https://apoorv.qzz.io) |
+| **[Twenty CRM React 19 Engine](https://github.com/twentyhq/twenty/pull/29349)** | Fixed infinite re-render cascading in `useFrontComponentExecutionContext` object selectors during heavy React 19 reconciliation. Merged in v2.57.0. | [PR #29349](https://github.com/twentyhq/twenty/pull/29349) |
+| **[Swap.io x402 Kinetic Vault](https://apoorv-xs.github.io/swap-x402/)** | Autonomous 60 FPS WebGL kinetic visualizer & procedural mesh with x402 on-chain USDC micropayment protocol. | [Live](https://apoorv-xs.github.io/swap-x402/) \| [Repo](https://github.com/apoorv-xs/swap-x402) |
+| **[Solana Validator Core](https://github.com/apoorv-xs/solana-validator-transaction-ordering)** | Deep L1 systems research: BankingStage, Jito MEV bundles, write-lock contention & latency simulations. | [Repo](https://github.com/apoorv-xs/solana-validator-transaction-ordering) |
+| **[Twenty CRM (YC W23)](https://github.com/twentyhq/twenty/pull/29173)** | Open-source server contribution: OAuth token refresh & provider expiration synchronization. Merged into main. | [PR #29173](https://github.com/twentyhq/twenty/pull/29173) |
+| **[Maison Anima](https://github.com/apoorv-xs/Maison-Anima)** | Luxury e-commerce frontend: GSAP, Web Audio API foley synthesis, wax-seal login, 3D parallax. | [Live](https://maison-anima.vercel.app) |
+| **[Flux](https://github.com/apoorv-xs/Flux)** | Real-time Navier-Stokes fluid simulation in WebGL. Double-buffered shader pipeline. Design-to-code exporter. | [Live](https://flux-fluid-studio.vercel.app) |
+| **[Oversight](https://github.com/apoorv-xs/Oversight)** | Full-stack network monitor: live packet capture to 3D WebGL globe at 60 FPS. Python / FastAPI / WebSockets. | [Repo](https://github.com/apoorv-xs/Oversight) |
+| **[LevelDevil](https://github.com/apoorv-xs/LevelDevil)** | Game-inspired portfolio. Custom collision logic, speedrun mechanics. Vanilla JS, no frameworks. | [Repo](https://github.com/apoorv-xs/LevelDevil) |
 
 ---
 
@@ -74,6 +74,6 @@ Performance and aesthetics aren't a tradeoff.
 They're the same problem.
 ```
 
-*Available for 48h Fixed-Scope Sprints ($250 / ₹15k) & 60 FPS Performance Contracts* · [apoorv.qzz.io/sprint](https://apoorv.qzz.io/sprint)
+Available for 24-48h fixed-scope sprints (from USD 800 global / INR 12k India) and 60 FPS performance audits. Book a sprint at https://apoorv-xs.vercel.app/sprint
 
 </div>
