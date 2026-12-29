@@ -27,7 +27,6 @@
 
 ### Verified Proof-of-Work & Institutional Validation
 
-[![Twenty CRM React 19 Performance](https://img.shields.io/badge/Twenty_CRM_(YC_W23)-React_19_Performance_(PR_#29349)-20232A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/twentyhq/twenty/pull/29349)
 [![Twenty CRM Open Source Contributor](https://img.shields.io/badge/Twenty_CRM_(YC_W23)-OSS_Contributor_(Commit_ddcddd4)-20232A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/twentyhq/twenty/pull/29173)
 [![Wordfence Security Researcher](https://img.shields.io/badge/Wordfence-AppSec_Researcher_(CWE--862)-D9381E?style=for-the-badge&logo=shield&logoColor=white)](https://www.wordfence.com/threat-intel/bug-bounty-program/)
 [![Three.js Recognized](https://img.shields.io/badge/Three.js-Recognized_by_Team-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://apoorv-xs.vercel.app/sprint)
